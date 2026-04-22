@@ -1,0 +1,53 @@
+{
+  "_comment": "Sample enemy templates. Loaded via EnemyTemplate.from_dict. Tier 1=outer, 4=deep, 5=Minotaur.",
+  "enemies": [
+    {
+      "id": "giant_rat",
+      "name": "Giant Rat",
+      "tier": 1,
+      "stats": { "max_hp": 8, "atk": 3, "def": 0, "spd": 140 }
+    },
+    {
+      "id": "stray_cur",
+      "name": "Stray Cur",
+      "tier": 1,
+      "stats": { "max_hp": 12, "atk": 4, "def": 1, "spd": 170 }
+    },
+    {
+      "id": "desperate_bandit",
+      "name": "Desperate Bandit",
+      "tier": 1,
+      "stats": { "max_hp": 18, "atk": 6, "def": 2, "spd": 150 }
+    },
+    {
+      "id": "labyrinth_cultist",
+      "name": "Labyrinth Cultist",
+      "tier": 2,
+      "stats": { "max_hp": 22, "atk": 7, "def": 2, "spd": 160 }
+    },
+    {
+      "id": "ghoul",
+      "name": "Corridor Ghoul",
+      "tier": 2,
+      "stats": { "max_hp": 28, "atk": 8, "def": 3, "spd": 130 }
+    },
+    {
+      "id": "broken_construct",
+      "name": "Broken War-Construct",
+      "tier": 3,
+      "stats": { "max_hp": 55, "atk": 11, "def": 6, "spd": 110 }
+    },
+    {
+      "id": "warden_demon",
+      "name": "Warden of the Deep",
+      "tier": 4,
+      "stats": { "max_hp": 80, "atk": 14, "def": 7, "spd": 140, "crit": 0.10 }
+    },
+    {
+      "id": "minotaur",
+      "name": "The Minotaur",
+      "tier": 5,
+      "stats": { "max_hp": 250, "atk": 22, "def": 10, "spd": 160, "crit": 0.12 }
+    }
+  ]
+}

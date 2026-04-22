@@ -1,0 +1,40 @@
+{
+  "npc_id": "the_lamplighter",
+  "portrait": "the_lamplighter.png",
+  "nodes": {
+    "start": {
+      "text": "You've come far, warrior. Farther than most. The wicks still burn — for now.",
+      "choices": [
+        { "text": "Who are you?", "next": "who" },
+        { "text": "What is this place?", "next": "where" },
+        { "text": "I'm looking for the Minotaur.", "next": "beast" },
+        { "text": "Leave.", "next": null }
+      ]
+    },
+    "who": {
+      "text": "A keeper. The walls remember their dead; I remember their names. That is all.",
+      "choices": [
+        { "text": "Back.", "next": "start" }
+      ]
+    },
+    "where": {
+      "text": "The Labyrinth. You know that. What you do not know is that it has corners older than the world above. I live in one of them.",
+      "choices": [
+        { "text": "Back.", "next": "start" }
+      ]
+    },
+    "beast": {
+      "text": "Then you are already lost. Good. The found ones never make it past the second ring.",
+      "choices": [
+        { "text": "Will you come with me?", "next": "recruit" },
+        { "text": "Back.", "next": "start" }
+      ]
+    },
+    "recruit": {
+      "text": "...My lantern for your sword, then. I will walk at your side until one of us is dark.",
+      "choices": [
+        { "text": "[Recruit The Lamplighter]", "next": null }
+      ]
+    }
+  }
+}

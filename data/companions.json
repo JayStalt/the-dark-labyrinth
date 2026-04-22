@@ -1,0 +1,26 @@
+{
+  "_comment": "Starter companion pool. Three designed for the vertical slice; expand to 10-12 for v1.",
+  "companions": [
+    {
+      "id": "the_lamplighter",
+      "name": "The Lamplighter",
+      "role": "support",
+      "hook": "Walks the deep corridors with a lantern that shouldn't burn so long.",
+      "stats": { "max_hp": 22, "atk": 5, "def": 2, "spd": 175, "crit": 0.08 }
+    },
+    {
+      "id": "spear_of_ash",
+      "name": "Spear-of-Ash",
+      "role": "dps",
+      "hook": "Exile of a kingdom that no longer exists above ground.",
+      "stats": { "max_hp": 26, "atk": 9, "def": 2, "spd": 185, "crit": 0.10 }
+    },
+    {
+      "id": "the_forgotten_priestess",
+      "name": "The Forgotten Priestess",
+      "role": "caster",
+      "hook": "A former priestess of a god nobody remembers.",
+      "stats": { "max_hp": 20, "atk": 8, "def": 1, "spd": 165, "crit": 0.12 }
+    }
+  ]
+}
